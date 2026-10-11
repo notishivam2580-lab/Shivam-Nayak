@@ -10,7 +10,7 @@ export const PERSONAL_INFO = {
   aboutHeading: 'I TRANSFORM DATA INTO ACTIONABLE INTELLIGENCE.',
   aboutBio: "I'm Shivam Nayak, a Data Analyst and business intelligence specialist decoding complex datasets into strategic insights and high-impact visual stories. I love extracting hidden patterns from raw numbers to engineer predictive decisions that empower organizations.",
   extendedBio: "With 1+ years of focused industry experience specializing in statistical analysis, automated ETL pipelines, predictive modeling, and executive dashboard design. Working across SQL, Python (Pandas, NumPy, Scikit-Learn), Power BI, and Tableau, I translate complex enterprise datasets into clear visual narratives and revenue-driving decisions.",
-  email: 'noti.shivam2580@gmail.com',
+  email: 'notishivam2580@gmail.com',
   phone: '+91 7982762776',
   location: 'Remote Worldwide',
   availability: 'Open for Projects',
