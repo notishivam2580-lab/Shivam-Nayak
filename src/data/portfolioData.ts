@@ -177,6 +177,38 @@ export const PROJECTS: Project[] = [
     demoUrl: '#demo',
     githubUrl: 'https://github.com',
     metrics: '87% ROI & 82% equity share tracked across 3 test projects'
+  },
+  {
+    id: 'looker-studio-finance-analytics',
+    title: 'FINANCE ANALYTICS DASHBOARD',
+    category: 'FINANCIAL MODELING',
+    image: '/assets/proj_looker_finance_analytics.jpg',
+    imagePosition: 'left center',
+    description: 'Interactive Looker Studio finance dashboard tracking ₹55.39M sales, 31.6M profit, cost of sales, and regional product performance.',
+    longDescription: 'An interactive business intelligence and financial analytics dashboard built in Google Looker Studio connected to Sales data. Features regional filter controls, top-level KPI scorecards (₹55.39M Sales, 31.6M Profit, 23.8M Cost of Sales, 1.9M Unit Cost, 4.4M Price, 1.6K Products), profit breakdowns by country, product category, sub-category, and promotion, plus monthly Sales & Profit trends and quarterly Cost Analysis.',
+    tags: ['Looker Studio', 'Financial Analytics', 'BI Dashboard', 'KPI Tracking'],
+    year: '2026',
+    client: 'Retail & Sales Finance',
+    role: 'BI & Data Analyst',
+    demoUrl: '#demo',
+    githubUrl: 'https://github.com',
+    metrics: 'Tracked ₹55.39M sales & 31.6M profit across 1.6K products'
+  },
+  {
+    id: 'looker-studio-general-overview',
+    title: 'GENERAL OVERVIEW DASHBOARD',
+    category: 'DATA STORYTELLING',
+    image: '/assets/proj_looker_general_overview.png',
+    imagePosition: 'left center',
+    description: 'Interactive Looker Studio retail overview dashboard with Segment, Category & Region filters, order trends, and sales breakdowns.',
+    longDescription: 'A multi-dimensional retail and order analytics dashboard built in Google Looker Studio. Features interactive Segment (Home Office, Corporate, Consumer), Category (Technology, Office Supplies, Furniture), and Region (West, South, East, Central) filter panels alongside Order by State, stacked Order by Category, monthly Order Trend line chart, and Sales by City, Category, and Region visualizations.',
+    tags: ['Looker Studio', 'Sales Analytics', 'BI Dashboard', 'Interactive Filters'],
+    year: '2026',
+    client: 'Retail & Order Operations',
+    role: 'BI & Data Analyst',
+    demoUrl: '#demo',
+    githubUrl: 'https://github.com',
+    metrics: 'Interactive slicing across 3 segments, 3 categories & 4 regions'
   }
 ];
 
