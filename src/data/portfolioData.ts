@@ -162,6 +162,21 @@ export const PROJECTS: Project[] = [
     demoUrl: '#demo',
     githubUrl: 'https://github.com',
     metrics: 'Mapped 50+ banking credit tiers with optimized queries'
+  },
+  {
+    id: 'diversification-and-test-business',
+    title: 'DIVERSIFICATION-AND-TEST-BUSINESS',
+    category: 'FINANCIAL MODELING',
+    image: '/assets/proj_diversification_business.png',
+    description: 'Interactive Excel business diversification & test dashboard tracking ROI, unit economics, breakeven forecast, and equity share.',
+    longDescription: 'A dark-themed strategic business intelligence and diversification dashboard built in Microsoft Excel. Tracks multi-project performance (Project-1 to Project-3), core KPIs (81% CR, 44% Margin, 55% KPI, 87% ROI), 12-period breakeven forecast, funnel conversion steps, age segmentation, product groups, unit economics (LTV, CAC, CRR, CAGR, ER), income vs. costs, and 82% equity share.',
+    tags: ['Excel', 'Dashboard Design', 'Financial Modeling', 'KPI Tracking'],
+    year: '2026',
+    client: 'Business Strategy & Expansion',
+    role: 'Excel & Financial Analyst',
+    demoUrl: '#demo',
+    githubUrl: 'https://github.com',
+    metrics: '87% ROI & 82% equity share tracked across 3 test projects'
   }
 ];
 
