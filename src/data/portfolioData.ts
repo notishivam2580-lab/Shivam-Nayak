@@ -271,7 +271,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote: "Shivam transformed our raw student and learning analytics into high-impact Power BI dashboards. His data-driven insights on user drop-offs and course performance helped us optimize engagement by over 35%.",
     name: 'Mr. Shubhamkar Vasit',
     role: 'Founder',
-    company: 'SVidya',
+    company: 'Adwordsify',
     avatar: '/assets/avatar_shubhamkar.jpg',
     rating: 5
   },
